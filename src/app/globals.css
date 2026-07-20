@@ -1,0 +1,145 @@
+@import "tailwindcss";
+
+:root {
+  --charcoal: #0b0c10;
+  --matte: #1f2833;
+  --matte-elevated: #2a3441;
+  --walnut: #3d2b1f;
+  --walnut-warm: #5c4033;
+  --emerald: #004d40;
+  --emerald-bright: #059669;
+  --champagne: #d4af37;
+  --champagne-light: #e8d48b;
+  --champagne-dark: #a8892a;
+  --cream: #f5f0e8;
+  --muted: #9ca3af;
+  --border-subtle: rgba(212, 175, 55, 0.18);
+}
+
+@theme inline {
+  --color-charcoal: var(--charcoal);
+  --color-matte: var(--matte);
+  --color-matte-elevated: var(--matte-elevated);
+  --color-walnut: var(--walnut);
+  --color-walnut-warm: var(--walnut-warm);
+  --color-emerald: var(--emerald);
+  --color-emerald-bright: var(--emerald-bright);
+  --color-champagne: var(--champagne);
+  --color-champagne-light: var(--champagne-light);
+  --color-champagne-dark: var(--champagne-dark);
+  --color-cream: var(--cream);
+  --color-muted: var(--muted);
+  --font-serif: var(--font-serif);
+  --font-sans: var(--font-sans);
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: var(--charcoal);
+  color: var(--cream);
+  font-family: var(--font-sans), system-ui, sans-serif;
+  overflow-x: hidden;
+}
+
+::selection {
+  background: color-mix(in srgb, var(--champagne) 40%, transparent);
+  color: var(--cream);
+}
+
+/* Subtle timber grain atmosphere */
+.bg-atmosphere {
+  background-color: var(--charcoal);
+  background-image:
+    radial-gradient(
+      ellipse 80% 50% at 50% -10%,
+      color-mix(in srgb, var(--walnut-warm) 22%, transparent),
+      transparent
+    ),
+    radial-gradient(
+      ellipse 60% 40% at 100% 50%,
+      color-mix(in srgb, var(--emerald) 12%, transparent),
+      transparent
+    ),
+    radial-gradient(
+      ellipse 50% 30% at 0% 80%,
+      color-mix(in srgb, var(--walnut) 18%, transparent),
+      transparent
+    );
+}
+
+.glass-nav {
+  background: color-mix(in srgb, var(--charcoal) 72%, transparent);
+  border-bottom: 1px solid var(--border-subtle);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+}
+
+.btn-champagne {
+  background: linear-gradient(135deg, var(--champagne-light), var(--champagne), var(--champagne-dark));
+  color: #1a1408;
+  box-shadow:
+    0 0 0 1px color-mix(in srgb, var(--champagne-light) 40%, transparent),
+    0 8px 28px color-mix(in srgb, var(--champagne) 28%, transparent);
+  transition: box-shadow 0.35s ease, transform 0.35s ease, filter 0.35s ease;
+}
+
+.btn-champagne:hover {
+  filter: brightness(1.06);
+  box-shadow:
+    0 0 0 1px color-mix(in srgb, var(--champagne-light) 55%, transparent),
+    0 10px 36px color-mix(in srgb, var(--champagne) 42%, transparent);
+}
+
+.btn-outline-cream {
+  border: 1px solid color-mix(in srgb, var(--cream) 35%, transparent);
+  color: var(--cream);
+  background: transparent;
+  transition: border-color 0.3s ease, background 0.3s ease;
+}
+
+.btn-outline-cream:hover {
+  border-color: var(--champagne);
+  background: color-mix(in srgb, var(--champagne) 8%, transparent);
+}
+
+.section-rule {
+  height: 1px;
+  background: linear-gradient(
+    90deg,
+    transparent,
+    var(--border-subtle),
+    color-mix(in srgb, var(--champagne) 45%, transparent),
+    var(--border-subtle),
+    transparent
+  );
+}
+
+.input-luxury {
+  width: 100%;
+  border-radius: 0.25rem;
+  border: 1px solid color-mix(in srgb, var(--cream) 12%, transparent);
+  background: color-mix(in srgb, var(--charcoal) 60%, transparent);
+  padding: 0.75rem 1rem;
+  color: var(--cream);
+  outline: none;
+  transition: border-color 0.25s ease, box-shadow 0.25s ease;
+}
+
+.input-luxury::placeholder {
+  color: color-mix(in srgb, var(--muted) 80%, transparent);
+}
+
+.input-luxury:focus {
+  border-color: color-mix(in srgb, var(--champagne) 55%, transparent);
+  box-shadow: 0 0 0 3px color-mix(in srgb, var(--champagne) 12%, transparent);
+}
+
+.map-grid {
+  background-image:
+    linear-gradient(color-mix(in srgb, var(--emerald-bright) 8%, transparent) 1px, transparent 1px),
+    linear-gradient(90deg, color-mix(in srgb, var(--emerald-bright) 8%, transparent) 1px, transparent 1px);
+  background-size: 28px 28px;
+}
