@@ -77,7 +77,7 @@ export default function Hero() {
               href="#reserve"
               className="btn-champagne inline-flex items-center justify-center rounded-sm px-7 py-3.5 text-center text-[0.7rem] font-semibold uppercase tracking-[0.16em]"
             >
-              Asegura Acceso Fundador — $30
+              Asegura Acceso Fundador — $25
             </a>
             <a
               href="#concept"

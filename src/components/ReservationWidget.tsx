@@ -326,10 +326,10 @@ export default function ReservationWidget() {
             Asegura tu lugar en el tee
           </h2>
           <p className="mt-5 text-sm font-light leading-relaxed text-cream/65 sm:text-base">
-            La tarifa estándar es $70 / hora por jugador. Los miembros fundadores
+            La tarifa estándar es $30 / hora por jugador. Los miembros fundadores
             aseguran reserva prioritaria a partir de febrero 2027, una bebida de
             bienvenida de cortesía y invitación a la fiesta VIP de
-            inauguración—con un depósito de $30 hoy.
+            inauguración—con un depósito de $25 hoy.
           </p>
         </motion.div>
 
@@ -346,7 +346,7 @@ export default function ReservationWidget() {
                 Tarifa Estándar
               </p>
               <p className="mt-3 font-serif text-5xl text-cream">
-                $70
+                $30
                 <span className="ml-2 text-lg font-sans font-light tracking-normal text-cream/50">
                   / hora / jugador
                 </span>
@@ -362,7 +362,7 @@ export default function ReservationWidget() {
                   Limitado
                 </span>
               </div>
-              <p className="mt-3 font-serif text-5xl text-champagne">$30</p>
+              <p className="mt-3 font-serif text-5xl text-champagne">$25</p>
               <ul className="mt-5 space-y-3 text-sm font-light text-cream/70">
                 {[
                   "Reserva prioritaria desde febrero 2027",
