@@ -21,10 +21,10 @@ export default function Hero() {
 
   return (
     <section id="top" className="relative flex min-h-[100svh] items-end overflow-hidden">
-      <div className="absolute inset-0">
+      <div className="absolute inset-0 overflow-hidden">
         <video
           ref={videoRef}
-          className="h-full w-full object-cover"
+          className="h-[133.333%] w-full object-cover object-top"
           muted
           autoPlay
           loop
