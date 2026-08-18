@@ -24,7 +24,7 @@ export default function Hero() {
       <div className="absolute inset-0 overflow-hidden">
         <video
           ref={videoRef}
-          className="h-[125%] w-full object-cover object-top"
+          className="h-[133.333%] w-full object-cover object-top"
           muted
           autoPlay
           loop
